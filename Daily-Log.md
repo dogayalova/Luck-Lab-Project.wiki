@@ -1,4 +1,8 @@
-- 16/6: Started with answering the questions for the assignment given by Joelle which aims to cover the background knowledge needed for the project. Created github wiki for the project plan, daily log and time frame. 
+- 16/6: I began by answering the background questions provided by Joelle, which are designed to ensure a solid theoretical foundation for the project. Additionally, I created a GitHub wiki to organize and document the project plan, maintain a daily work log, and outline the expected timeline.
 
-- 17/6: Finished the assignment, covered the theoretical background for AlphaFold2 and AlphaFold3, finalized and discussed the questions with Joelle. Tested and successfully ran the code for "AF3 raw output parsing.ipynb" for the main domain (not extensions). In addition, we did a weekly plan for the period of the internship. 
+- 17/6: I completed the assignment, which included reviewing the theoretical foundations of AlphaFold2 and AlphaFold3. After finalizing my responses, I discussed them with Joelle. I also tested and successfully ran the code in the notebook titled AF3 raw output parsing.ipynb, focusing on the main domain (excluding extensions). Furthermore, we prepared a weekly work plan for the remainder of the internship.
+
+- 23/6: I continued working on the AF3 raw output parsing code. While I was able to adjust the script for the test sample, adapting it to my local file system proved challenging. After discussing with Joelle, we decided that it would be more efficient for me to gain access to the lab's shared drive. This will allow me to continue modifying and testing the code directly within the original file system. Only a few lines of code need to be adjusted to include extended motifs, so this approach should streamline the process.
+
+- 24/6: 
 
