@@ -4,5 +4,7 @@
 
 - 23/6: I continued working on the AF3 raw output parsing code. While I was able to adjust the script for the test sample, adapting it to my local file system proved challenging. After discussing with Joelle, we decided that it would be more efficient for me to gain access to the lab's shared drive. This will allow me to continue modifying and testing the code directly within the original file system. Only a few lines of code need to be adjusted to include extended motifs, so this approach should streamline the process.
 
-- 24/6: 
+- 24/6: I checked the code for metrics and made sure I understood every block. Made some changes in both codes to test. Cloned the repo to local. Successfully pulled and pushed the changes I made on the code. Waiting for the lab computer to arrive to access the lab drive, so that I can try the code easily.
+
+- 25/6: 
 
