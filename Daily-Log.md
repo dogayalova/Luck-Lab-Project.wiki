@@ -6,5 +6,5 @@
 
 - 24/6: I checked the code for metrics and made sure I understood every block. Made some changes in both codes to test. Cloned the repo to local. Successfully pulled and pushed the changes I made on the code. Waiting for the lab computer to arrive to access the lab drive, so that I can try the code easily.
 
-- 25/6: 
+
 
