@@ -6,5 +6,6 @@
 
 - 24/6: I checked the code for metrics and made sure I understood every block. Made some changes in both codes to test. Cloned the repo to local. Successfully pulled and pushed the changes I made on the code. Waiting for the lab computer to arrive to access the lab drive, so that I can try the code easily.
 
+- 2/7: I successfully adjusted the code for raw parsing for the known_extension data. The code seems to run well and the outputs are as expected. I will arrange and clean the code, and then push the newest version to GitHub tomorrow. Also, will start with the metrics code tomorrow. However, there was a problem with the .tsv files of AF3 results. They seemed empty. This problem was reported to the necessary department, and we are waiting for a response. 
 
 
