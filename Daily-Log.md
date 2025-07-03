@@ -9,4 +9,4 @@
 - 2/7: I successfully adjusted the code for raw parsing for the known_extension data. The code seems to run well and the outputs are as expected. I will arrange and clean the code, and then push the newest version to GitHub tomorrow. Also, will start with the metrics code tomorrow. However, there was a problem with the .tsv files of AF3 results. They seemed empty. This problem was reported to the necessary department, and we are waiting for a response. 
 
 
--3/7: Cleaning and making the parsing code better. Cloned the repo to the lab computer and tried pulling and pushing. Also started editing a Google slide show, explaining what were the necessary changes in the code and why. 
+- 3/7: Cleaning and making the parsing code better. Cloned the repo to the lab computer and tried pulling and pushing. Also started editing a Google slide show, explaining what were the necessary changes in the code and why. 
