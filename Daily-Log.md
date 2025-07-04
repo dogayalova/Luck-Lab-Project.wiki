@@ -10,3 +10,5 @@
 
 
 - 3/7: Cleaning and making the parsing code better. Cloned the repo to the lab computer and tried pulling and pushing. Also started editing a Google slide show, explaining what were the necessary changes in the code and why. 
+
+- 4/7: I worked on the metrics code. 
