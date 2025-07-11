@@ -12,3 +12,5 @@
 - 3/7: Cleaning and making the parsing code better. Cloned the repo to the lab computer and tried pulling and pushing. Also started editing a Google slide show, explaining what were the necessary changes in the code and why. 
 
 - 4/7: I worked on the metrics code. 
+
+- 11/7: I got the outputs from the metrics code, but skipped IPSAE metric and interactions. Started data exploration and QC. Wrote an R script to merge the excel tables of the AF3 sample output and the AF2 reference that is on the paper under supplementary materials (DATA SET EV4). Produced some plots comparing both data and added them on the slide. Calculated the absolute difference and percent differences between metrics. However, we still don't have data in the .tsv files so we are waiting for them to be updated. So the RMSD values are not perfect yet. Results will change when the data arrives. 
