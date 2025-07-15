@@ -14,3 +14,5 @@
 - 4/7: I worked on the metrics code. 
 
 - 11/7: I got the outputs from the metrics code, but skipped IPSAE metric and interactions. Started data exploration and QC. Wrote an R script to merge the excel tables of the AF3 sample output and the AF2 reference that is on the paper under supplementary materials (DATA SET EV4). Produced some plots comparing both data and added them on the slide. Calculated the absolute difference and percent differences between metrics. However, we still don't have data in the .tsv files so we are waiting for them to be updated. So the RMSD values are not perfect yet. Results will change when the data arrives. Added many plots to analyze and compare the data. 
+
+- 15/7: I created the heatmap on R, on the same script. Also, investigated the extreme valued structures on ChimeraX to see if the RMSD values when ref is aligned to the sample gives bad results as the calculation code did. That way, we can find out if there is something wrong with the code or the structure is in fact not aligning well. Tomorrow, I will focus on searching for new binding pockets by comparing the RMSD values focusing only on the random minimal samples. 
