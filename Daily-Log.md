@@ -18,3 +18,8 @@
 - 15/7: I created the heatmap on R, on the same script. Also, investigated the extreme valued structures on ChimeraX to see if the RMSD values when ref is aligned to the sample gives bad results as the calculation code did. That way, we can find out if there is something wrong with the code or the structure is in fact not aligning well. Tomorrow, I will focus on searching for new binding pockets by comparing the RMSD values focusing only on the random minimal samples. 
 
 - 16/7: I created mirrored bar plot for AF2 and AF3 comparison. Also, adjusted the code and pushed it to GitHub for random_minimal for alternative binding pocket exploration. Tomorrow, I will continue with viewing the predicted random_minimal structures on ChimeraX, with the solved structures (not first PDB ID but the second one, PDB ID random paired).  
+
+- 21/7: I finally figured out the code for metrics_binding_pocket. I evaluated the RMSD values as RMSD>0.5 would indicate a different binding pocket.
+
+- 22/7: I visualized all the classes of proteins that have RMSD value of backbone and domain bigger than 0.5 on PyMol, and inspected the binding sites of the motifs. 
+
