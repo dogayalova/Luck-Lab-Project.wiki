@@ -11,8 +11,5 @@ I will document the timeline, workflow, and technical details of the project her
 ## Timeline  
 [Detailed time plan](Time-Plan)
 
-## Project Steps & Workflow  
-[Project flow and technical pipeline](Project-Steps)
-
 ## Daily Log
 [Daily notes](Daily-Log)
